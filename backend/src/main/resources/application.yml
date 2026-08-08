@@ -1,0 +1,30 @@
+server:
+  port: 8080
+
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5433/ragdemo
+    username: ragdemo
+    password: ragdemo
+    driver-class-name: org.postgresql.Driver
+  servlet:
+    multipart:
+      max-file-size: 25MB
+      max-request-size: 25MB
+
+# Chat/generation via Groq (free tier, OpenAI-compatible API)
+groq:
+  api-key: ${GROQ_API_KEY:}
+  chat-model: llama-3.3-70b-versatile
+  base-url: https://api.groq.com/openai/v1
+
+# Embeddings via local Ollama (no API key, runs on your machine)
+ollama:
+  base-url: http://localhost:11434
+  embedding-model: nomic-embed-text
+  embedding-dimensions: 768
+
+rag:
+  chunk-size: 800
+  chunk-overlap: 150
+  top-k: 5

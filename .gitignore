@@ -1,0 +1,80 @@
+# Java / Maven
+**/target/
+**/.mvn/
+**/*.class
+**/*.jar
+**/*.war
+**/*.ear
+**/*.iml
+**/*.log
+
+# Spring Boot
+spring-boot-devtools.properties
+
+# Node / Angular
+frontend/node_modules/
+frontend/dist/
+frontend/.angular/
+frontend/.cache/
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/package-lock.json
+frontend/.env*
+
+# OS files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# IDE files
+.vscode/
+.idea/
+*.code-workspace
+
+# Environment variables
+.env
+*.env
+.env.*
+
+# Local secrets - never commit
+backend/src/main/resources/application-local.yml
+
+# Docker
+docker-compose.override.yml
+docker-compose.*.yml
+
+# Database
+*.db
+*.sqlite
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Temporary and backup files
+tmp/
+*.tmp
+*.swp
+*~
+*.bak
+*.orig
+*.temp
+
+# OS metadata
+.AppleDouble
+.LSOverride
+
+# macOS folder attributes
+Icon?
+
+# Thumbnails
+Thumbs.db
+
+# Others
+coverage/
+.idea_modules/
